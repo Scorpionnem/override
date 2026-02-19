@@ -1,0 +1,18 @@
+# ls
+> level00
+
+# ./level00
+> header
+> Password:
+
+By decompiling the project, we can see that it does a scanf on a int[4].
+We can also easily read that it compares the first int read to 5276
+If we enter the right int it then launches a shell as level01
+
+# ./level00
+> Password:5276
+> Authenticated!
+> $ whoami
+> level01
+> $ cat /home/users/level01/.pass
+> uSq2ehEGT6c9S24zbshexZQBXUGrncxn5sD5QfGL
